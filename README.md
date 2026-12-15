@@ -1,0 +1,1 @@
+Dieses Projekt dient der Planung und Organisation eines gemeinsamen Picknicks auf dem Campus.
