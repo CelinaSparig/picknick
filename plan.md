@@ -9,6 +9,8 @@
 - Ankommen und Decken ausbreiten
 - Essen
 - Runde Werwolf spielen
+- Karaoke singen
+- Gamba
 
 ## Mitbringen
 - Picknickdecke
